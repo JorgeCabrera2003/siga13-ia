@@ -1,0 +1,17 @@
+﻿# Pycache y bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Variables de entorno y modelos entrenados locales pesados
+.env
+.env.*
+!.env.example
+*.pkl
+*.joblib
+*.log
