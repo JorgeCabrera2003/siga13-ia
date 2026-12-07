@@ -12,3 +12,9 @@ Microservicio desacoplado en **Python 3.11+ (FastAPI + scikit-learn)** inspirado
 ## Estado Actual
 
 - **Fase 1 (Levantamiento y Diseño):** Repositorio inicializado en estado de planificación (`main` / `dev`). No se inicia codificación hasta validar el Cuadro de Procesos tras la visita al taller.
+
+## Flujo de Ramas del Equipo
+
+Ver [CONTRIBUTING.md](CONTRIBUTING.md):
+- Ramas personales: `jorge-dev`, `abraham-dev`, `elioc-dev`.
+- Integración por PR aprobado: `<miembro>-dev -> dev -> main`.
